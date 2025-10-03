@@ -1,0 +1,14 @@
+[project]
+name = "home-credit-default-risk"
+version = "1.0.0"
+description = "Home Credit Default Risk prediction using AutoGluon"
+requires-python = "==3.12"
+dependencies = [
+    "autogluon",
+    "seaborn>=0.13.2",
+]
+
+[project.optional-dependencies]
+
+[tool.uv]
+dev-dependencies = []
